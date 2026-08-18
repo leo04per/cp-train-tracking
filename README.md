@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/leo04per-cp-train-tracking-badge.png)](https://mseep.ai/app/leo04per-cp-train-tracking)
+
  🚆 CP TrainTracking ChatBot
 [![smithery badge](https://smithery.ai/badge/@leo04per/cp-train-tracking)](https://smithery.ai/server/@leo04per/cp-train-tracking)
 
